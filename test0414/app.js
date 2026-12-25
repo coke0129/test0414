@@ -3,9 +3,7 @@
 const express =require("express");
 const app =express();
 const port = 3000;
-const database ={0:"A",
-                 1:"B",
-                 2:"C",
+const database ={0:"バイト疲れた。"
 };
 app.use(express.static("public"));
 app.use(express.urlencoded({extended: true}));
